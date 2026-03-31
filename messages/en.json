@@ -1,0 +1,33 @@
+{
+  "Header": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "testimonials": "Testimonials",
+    "hireMe": "Hire Me"
+  },
+  "Settings": {
+    "settings": "Settings",
+    "title": "Preferences",
+    "subtitle": "Customize your experience",
+    "theme": "Theme",
+    "darkMode": "Dark mode",
+    "lightMode": "Light mode",
+    "language": "Language",
+    "close": "Close",
+    "toggleTheme": "Toggle theme",
+    "english": "English",
+    "arabic": "Arabic"
+  },
+  "Hero": {
+    "badge": "Available for new projects",
+    "title": "I engineer",
+    "highlight": "Impactful",
+    "words": ["Fast", "Scalable", "Modern", "Secure"],
+    "titleEnd": "Digital Experiences",
+    "subtitle": "MERN Stack Expert | React & Next.js Specialist",
+    "description": "Crafting high-performance web applications with clean code and seamless UX.",
+    "projects": "Explore Projects",
+    "hire": "Get in touch"
+  }
+}
