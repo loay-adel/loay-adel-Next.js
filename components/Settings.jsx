@@ -14,20 +14,12 @@ const Settings = () => {
   const pathname = usePathname();
   const currentLocale = useLocale();
   const t = useTranslations("Settings");
-  const [mounted, setMounted] = useState(false);
-
-  // Ensure theme is mounted to avoid hydration mismatch
-  useEffect(() => {
-    setMounted(true);
-  }, []);
 
   const switchLang = (locale) => {
-    // Preserve the full path including hash and query params
-    const currentPath = pathname.slice(3); // Remove the current locale from path
+    const currentPath = pathname.slice(3);
     const newPath = `/${locale}${currentPath}`;
     router.push(newPath);
 
-    // Close settings after language change on mobile
     if (window.innerWidth < 768) {
       setSettingOpen(false);
     }
@@ -41,7 +33,6 @@ const Settings = () => {
     setSettingOpen(!settingOpen);
   };
 
-  // Close on escape key
   useEffect(() => {
     const handleEsc = (e) => {
       if (e.key === "Escape" && settingOpen) {
@@ -52,7 +43,6 @@ const Settings = () => {
     return () => window.removeEventListener("keydown", handleEsc);
   }, [settingOpen]);
 
-  // Prevent body scroll when settings is open on mobile
   useEffect(() => {
     if (settingOpen && window.innerWidth < 768) {
       document.body.style.overflow = "hidden";
@@ -64,24 +54,18 @@ const Settings = () => {
     };
   }, [settingOpen]);
 
-  if (!mounted) {
-    return null;
-  }
-
   return (
-    <>
+    <div className="fixed bottom-6 right-6 z-50">
       {/* Settings Button */}
-      <div className="fixed bottom-6 right-6 z-50">
-        <button
-          onClick={openSettings}
-          className="group relative flex items-center justify-center w-12 h-12 rounded-full bg-gradient-to-r from-primary to-primary/80 hover:from-primary/90 hover:to-primary/70 transition-all duration-300 shadow-lg hover:shadow-xl hover:scale-110"
-          aria-label={t("settings")}
-        >
-          <SettingsIcon
-            className={`w-5 h-5 text-primary-foreground transition-transform duration-300 ${settingOpen ? "rotate-90" : "group-hover:rotate-45"}`}
-          />
-        </button>
-      </div>
+      <button
+        onClick={openSettings}
+        className="group relative flex items-center justify-center w-12 h-12 rounded-full bg-gradient-to-r from-primary to-primary/80 hover:from-primary/90 hover:to-primary/70 transition-all duration-300 shadow-lg hover:shadow-xl hover:scale-110"
+        aria-label={t("settings")}
+      >
+        <SettingsIcon
+          className={`w-5 h-5 text-primary-foreground transition-transform duration-300 ${settingOpen ? "rotate-90" : "group-hover:rotate-45"}`}
+        />
+      </button>
 
       {/* Backdrop for mobile */}
       {settingOpen && (
@@ -93,7 +77,7 @@ const Settings = () => {
 
       {/* Settings Panel */}
       {settingOpen && (
-        <div className="fixed bottom-24 right-6 z-50 md:absolute md:bottom-20 md:right-0 w-[calc(100%-3rem)] md:w-80 bg-card border border-border rounded-2xl shadow-2xl overflow-hidden animate-in slide-in-from-bottom-2 fade-in duration-200">
+        <div className="absolute bottom-full right-0 mb-4 z-50 w-[calc(100vw-3rem)] md:w-80 max-w-[calc(100vw-3rem)] md:max-w-80 bg-card border border-border rounded-2xl shadow-2xl overflow-hidden animate-in slide-in-from-bottom-2 fade-in duration-200">
           {/* Header */}
           <div className="px-5 py-4 bg-gradient-to-r from-primary/5 to-primary/10 border-b border-border flex items-center justify-between">
             <div>
@@ -113,7 +97,7 @@ const Settings = () => {
             </button>
           </div>
 
-          {/* Theme Section with shadcn Switch */}
+          {/* Theme Section with  Switch */}
           <div className="px-5 py-4 border-b border-border hover:bg-secondary/30 transition-colors">
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-3">
@@ -193,7 +177,7 @@ const Settings = () => {
           </div>
         </div>
       )}
-    </>
+    </div>
   );
 };
 

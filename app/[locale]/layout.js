@@ -218,7 +218,7 @@ export default async function LocaleLayout({ children, params }) {
         <meta name="geo.position" content="26.820553;30.802498" />
         <meta name="ICBM" content="26.820553, 30.802498" />
 
-        <script
+        <Script
           id="person-schema"
           type="application/ld+json"
           strategy="afterInteractive"
@@ -255,8 +255,10 @@ export default async function LocaleLayout({ children, params }) {
           }}
         />
 
-        <script
+        <Script
+          id="website-schema"
           type="application/ld+json"
+          strategy="afterInteractive"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               "@context": "https://schema.org",

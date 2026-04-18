@@ -29,5 +29,264 @@
     "description": "Crafting high-performance web applications with clean code and seamless UX.",
     "projects": "Explore Projects",
     "hire": "Get in touch"
+  },
+  "projects": {
+    "title": "Featured ",
+    "subtitle": "A showcase of my recent work and technical capabilities",
+    "showLess": "Show Less",
+    "viewMore": "View More Projects",
+    "liveDemo": "Live Demo",
+    "comingSoon": "Coming Soon",
+    "total": "total projects",
+    "live": "live",
+    "openSource": "open source",
+    "noProjects": "No projects available",
+    "badge": "Portfolio Showcase",
+    "highlight": "Projects"
+  },
+  "projectsList": [
+    {
+      "title": "Click Cart-Connect",
+      "description": "Full-featured online store with cart and payment integration",
+      "brief": "A full e-commerce site built for a graduation project with cart, product listing, and admin functionalities."
+    },
+    {
+      "title": "GIOCO",
+      "description": "Digital Menu for Restaurant",
+      "brief": "An interactive digital menu allowing customers to view items and place orders."
+    },
+    {
+      "title": "Portfolio",
+      "description": "Showcase for MR Ziad",
+      "brief": "Developed a modern, fast, and fully responsive personal website."
+    },
+    {
+      "title": "Book Summarizer",
+      "description": "AI-powered book summarization tool",
+      "brief": "AI-powered application that summarizes books and searches Amazon."
+    },
+    {
+      "title": "E-commerce Platform",
+      "description": "Online store with cart and payment",
+      "brief": "Complete e-commerce solution with shopping cart and payment processing."
+    },
+    {
+      "title": "Dashboard UI",
+      "description": "Analytics dashboard with charts",
+      "brief": "Modern analytics dashboard with data visualization."
+    },
+    {
+      "title": "Mobile App Design",
+      "description": "Cross-platform mobile app",
+      "brief": "Cross-platform mobile application for iOS and Android."
+    },
+    {
+      "title": "Portfolio Website",
+      "description": "Creative portfolio showcase",
+      "brief": "Creative portfolio website showcasing design and development work."
+    }
+  ],
+  "about": {
+    "title": "About",
+    "highlight": "Me",
+    "subtitle": "Passionate about creating exceptional digital experiences",
+    "badge": "About Me",
+    "description": {
+      "part1": "I'm a full-stack developer with a passion for building modern, scalable web applications. With over 5 years of experience in the MERN stack, I specialize in creating fast, responsive, and user-friendly interfaces.",
+      "part2": "My expertise lies in React and Next.js for frontend development, coupled with Node.js and MongoDB for robust backend solutions. I believe in writing clean, maintainable code and staying up-to-date with the latest web technologies. Whether it's a complex SaaS platform, an e-commerce solution, or a sleek portfolio site, I bring technical expertise and creative problem-solving to every project."
+    },
+    "features": {
+      "frontend": {
+        "title": "Frontend Development",
+        "description": "Building fast, responsive interfaces using React, Next.js, and Tailwind with a focus on performance and UX."
+      },
+      "fullstack": {
+        "title": "Full-Stack Applications",
+        "description": "Developing complete MERN stack applications with scalable architecture and clean backend logic."
+      },
+      "performance": {
+        "title": "Performance Optimization",
+        "description": "Improving speed, SEO, and Core Web Vitals for better user experience and higher conversion rates."
+      },
+      "ui": {
+        "title": "UI Implementation",
+        "description": "Converting designs into pixel-perfect, interactive interfaces with smooth animations and modern aesthetics."
+      }
+    },
+    "stats": {
+      "years": "Years Experience",
+      "projects": "Projects Completed"
+    }
+  },
+  "skills": {
+    "badge": "Technical Arsenal",
+    "title": "Skills &",
+    "highlight": "Expertise",
+    "subtitle": "Technologies I work with to bring ideas to life"
+  },
+  "testimonials": {
+    "title": "Client",
+    "highlight": "Testimonials",
+    "badge": "Client Testimonials",
+    "subtitle": "What clients say about working with me",
+    "client": "Client",
+    "viewAll": "View All Reviews",
+    "totalReviews": "Total Reviews",
+    "averageRating": "Average Rating",
+    "satisfiedClients": "100% Satisfied Clients",
+    "viewMore": "view more",
+    "showLess": "show less",
+    "stats": {
+      "projectsCompleted": "Projects Completed",
+      "yearsExperience": "Years Experience",
+      "satisfactionRate": "Satisfaction Rate",
+      "happyClients": "Happy Clients"
+    },
+    "titles": {
+      "restaurant": "Restaurant Menu Order System",
+      "funnel": "Sales Funnel Optimization",
+      "engineer": "Civil Engineer Portfolio",
+      "landing": "Clone Landing Page",
+      "ai": "AI Based Web Page",
+      "gmail": "Gmail API Integration",
+      "salla": "Styling of (Salla) Store",
+      "automation": "Gmail API Automation"
+    },
+    "quotes": {
+      "restaurant": "Delivered exceptional work on our restaurant ordering system with great attention to detail and perfect execution.",
+      "funnel": "The funnel Loay built increased our conversion rate by 35%. Professional and results-driven work!",
+      "engineer": "Helped me showcase my civil engineering portfolio professionally. The site looks amazing and has helped me get more clients.",
+      "landing": "Perfectly cloned the landing page as requested. Fast delivery and great communication.",
+      "ai": "Styled the Flask webapp beautifully and handled the VPS hosting setup. Very satisfied with the result.",
+      "gmail": "Integrated Gmail API seamlessly to fetch verification codes and improved the overall system logic. Great technical expertise!",
+      "salla": "Worked on styling a Salla store; although the client had different preferences, the project was completed as requested with professionalism.",
+      "automation": "Built an automated Gmail API system that retrieves 2FA verification codes from incoming emails and instantly delivers them to users, streamlining the login process for game account sales."
+    },
+    "contact": {
+      "badge": "Get In Touch",
+      "title": "Let's",
+      "highlight": "Connect",
+      "subtitle": "Have a project in mind? I'd love to hear from you!",
+      "info": {
+        "email": "Email",
+        "phone": "Phone",
+        "location": "Location",
+        "address": "Egypt, Cairo"
+      },
+      "social": {
+        "title": "Connect with me"
+      },
+      "form": {
+        "name": "Your Name",
+        "namePlaceholder": "John Doe",
+        "email": "Email Address",
+        "emailPlaceholder": "john@example.com",
+        "phone": "Phone Number",
+        "phonePlaceholder": "+123 456 7890",
+        "optional": "Optional",
+        "subject": "Subject",
+        "subjectPlaceholder": "Project Inquiry",
+        "message": "Message",
+        "messagePlaceholder": "Tell me about your project...",
+        "send": "Send Message",
+        "sending": "Sending...",
+        "success": "Message sent successfully! I'll get back to you soon.",
+        "error": "Failed to send message. Please try again later."
+      },
+      "errors": {
+        "nameRequired": "Name is required (minimum 2 characters)",
+        "emailRequired": "Email is required",
+        "emailInvalid": "Please enter a valid email address",
+        "phoneInvalid": "Please enter a valid phone number",
+        "subjectRequired": "Subject is required",
+        "messageRequired": "Message is required (minimum 10 characters)"
+      }
+    }
+  },
+  "contact": {
+    "badge": "Get In Touch",
+    "title": "Let's",
+    "highlight": "Connect",
+    "subtitle": "Have a project in mind? I'd love to hear from you!",
+    "info": {
+      "email": "Email",
+      "phone": "Phone",
+      "location": "Location",
+      "address": "Egypt, Cairo"
+    },
+    "social": {
+      "title": "Connect with me"
+    },
+    "subjects": {
+      "project_inquiry": "Project Inquiry",
+      "collaboration": "Collaboration Opportunity",
+      "job_opportunity": "Job Opportunity",
+      "support": "Technical Support",
+      "feedback": "Feedback",
+      "other": "Other"
+    },
+    "projectTypes": {
+      "corporate_website": "Corporate Website",
+      "ecommerce": "E-commerce Store",
+      "web_application": "Web Application / SaaS",
+      "portfolio": "Portfolio Website",
+      "landing_page": "Landing Page",
+      "dashboard": "Admin Dashboard",
+      "api_integration": "API Integration",
+      "maintenance": "Website Maintenance",
+      "consulting": "Technical Consulting",
+      "other_project": "Other Web Project"
+    },
+    "projectScope": {
+      "basic": "Basic (Simple website, 1-5 pages)",
+      "standard": "Standard (Complex website, 6-15 pages, basic features)",
+      "premium": "Premium (Full-featured application, custom functionality)",
+      "enterprise": "Enterprise (Large-scale platform, advanced integrations)",
+      "not_sure": "Not sure yet - Let's discuss"
+    },
+    "timeline": {
+      "asap": "ASAP (Within 2 weeks)",
+      "1_2_weeks": "1-2 weeks",
+      "1_month": "1 month",
+      "1_3_months": "1-3 months",
+      "3_6_months": "3-6 months",
+      "flexible_timeline": "Flexible timeline"
+    },
+    "quickResponse": {
+      "title": "Quick Response Time",
+      "message": "I typically respond within 24 hours during business days. For urgent matters, please mention 'URGENT' in your message."
+    },
+    "form": {
+      "name": "Your Name",
+      "namePlaceholder": "John Doe",
+      "email": "Email Address",
+      "emailPlaceholder": "john@example.com",
+      "phone": "Phone Number",
+      "phonePlaceholder": "+123 456 7890",
+      "optional": "Optional",
+      "subject": "Subject",
+      "subjectPlaceholder": "Select a subject",
+      "projectType": "Project Type",
+      "projectTypePlaceholder": "Select project type",
+      "projectScope": "Project Scope",
+      "projectScopePlaceholder": "Select project scope",
+      "timeline": "Expected Timeline",
+      "timelinePlaceholder": "Select timeline",
+      "message": "Message",
+      "messagePlaceholder": "Tell me about your project, goals, and requirements...",
+      "send": "Send Message",
+      "sending": "Sending...",
+      "success": "Message sent successfully! I'll get back to you within 24 hours.",
+      "error": "Failed to send message. Please try again later or email me directly.",
+      "notProvided": "Not provided"
+    },
+    "errors": {
+      "nameRequired": "Name is required (minimum 2 characters)",
+      "emailRequired": "Email is required",
+      "emailInvalid": "Please enter a valid email address",
+      "phoneInvalid": "Please enter a valid phone number",
+      "subjectRequired": "Subject is required",
+      "messageRequired": "Message is required (minimum 10 characters)"
+    }
   }
 }

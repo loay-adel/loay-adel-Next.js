@@ -50,15 +50,6 @@ const Hero = () => {
       </div>
 
       <div className="max-w-6xl w-full text-center z-10">
-        <motion.div
-          initial={{ opacity: 0, y: -10 }}
-          animate={{ opacity: 1, y: 0 }}
-          className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/5 border border-cyan-500/10 text-cyan-600 dark:text-cyan-400 text-xs font-medium mb-10 backdrop-blur-sm"
-        >
-          <Sparkles className="w-3.5 h-3.5" />
-          {t("badge")}
-        </motion.div>
-
         {/* Headline */}
         <h1 className="text-4xl sm:text-6xl md:text-8xl font-black tracking-tight text-foreground leading-[1.1]">
           {t("title")}{" "}
@@ -95,22 +86,25 @@ const Hero = () => {
 
         {/* Buttons */}
         <div className="mt-12 flex flex-col sm:flex-row items-center justify-center gap-5">
-          <Button
-            size="lg"
-            className="group h-14 px-10 rounded-2xl bg-primary text-primary-foreground hover:opacity-90 transition"
-          >
-            {t("projects")}
-            <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform rtl:rotate-180 rtl:group-hover:-translate-x-1" />
-          </Button>
-
-          <Button
-            size="lg"
-            variant="outline"
-            className="h-14 px-10 rounded-2xl border-border bg-background/40 backdrop-blur-md hover:bg-muted transition"
-          >
-            <Computer className="mr-2 w-5 h-5 opacity-60" />
-            {t("hire")}
-          </Button>
+          <a href="#projects">
+            <Button
+              size="lg"
+              className="group h-14 px-10 rounded-2xl bg-primary text-primary-foreground hover:opacity-90 transition"
+            >
+              {t("projects")}
+              <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform rtl:rotate-180 rtl:group-hover:-translate-x-1" />
+            </Button>
+          </a>
+          <a href="#contact">
+            <Button
+              size="lg"
+              variant="outline"
+              className="h-14 px-10 rounded-2xl border-border bg-background/40 backdrop-blur-md hover:bg-muted transition"
+            >
+              <Computer className="mr-2 w-5 h-5 opacity-60" />
+              {t("hire")}
+            </Button>
+          </a>
         </div>
       </div>
     </section>
