@@ -1,20 +1,22 @@
 import { NextIntlClientProvider } from "next-intl";
-import { getMessages, getTranslations } from "next-intl/server";
+import { getMessages } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
-import { Geist, Geist_Mono } from "next/font/google";
+
+import { Inter, JetBrains_Mono } from "next/font/google";
+
 import "../globals.css";
 import { ThemeProvider } from "@/components/theme-provider";
 import Script from "next/script";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const inter = Inter({
+  variable: "--font-sans",
   subsets: ["latin"],
   display: "swap",
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const jetbrainsMono = JetBrains_Mono({
+  variable: "--font-mono",
   subsets: ["latin"],
   display: "swap",
 });
@@ -122,7 +124,6 @@ export async function generateMetadata({ params }) {
     manifest: "/site.webmanifest",
     verification: {
       google: process.env.GOOGLE_SITE_VERIFICATION,
-      // Add other verification codes as needed
     },
     alternates: {
       canonical: `${process.env.NEXT_PUBLIC_SITE_URL}/${locale}`,
@@ -150,7 +151,7 @@ export default async function LocaleLayout({ children, params }) {
     <html
       lang={locale}
       dir={isRTL ? "rtl" : "ltr"}
-      className={`${geistSans.variable} ${geistMono.variable}`}
+      className={`${inter.variable} ${jetbrainsMono.variable}`}
       suppressHydrationWarning
     >
       <head>

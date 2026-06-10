@@ -22,7 +22,7 @@ const Header = () => {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between py-3 md:py-4">
           {/* Logo */}
-          <a href={`/${locale}`} className="shrink-0">
+          <a href={`/${locale}`} className="shrink-0" aria-label="link to home">
             <Image
               src="/mlogo.webp"
               width={45}
@@ -41,13 +41,14 @@ const Header = () => {
                   <a
                     href={link.href}
                     className="text-foreground/80 hover:text-primary transition-colors duration-200 font-medium"
+                    aria-label="link"
                   >
                     {link.name}
                   </a>
                 </li>
               ))}
             </ul>
-            <a href={`/${locale}#contact`}>
+            <a href={`/${locale}#contact`} aria-label="go to contact">
               <button className="bg-primary text-white px-5 py-2.5 lg:px-6 lg:py-3 rounded-xl hover:opacity-90 transition-all duration-300 hover:scale-105 shadow-[0_0_20px_rgba(99,102,241,0.3)] text-sm lg:text-base font-semibold whitespace-nowrap">
                 {t("hireMe")}
               </button>
@@ -94,6 +95,7 @@ const Header = () => {
                 <a
                   href={link.href}
                   onClick={() => setIsMobileMenuOpen(false)}
+                  aria-label="link"
                   className="block py-3 text-lg font-medium text-foreground/80 hover:text-primary transition-colors duration-200"
                 >
                   {link.name}

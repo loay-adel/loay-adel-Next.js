@@ -313,7 +313,7 @@ const Contact = () => {
     {
       name: "WhatsApp",
       icon: FiMessageCircle,
-      url: "https://wa.me/01123552436",
+      url: "https://wa.me/01507999671",
       color: "hover:text-[#25D366]",
     },
   ];
@@ -365,6 +365,7 @@ const Contact = () => {
         <select
           name={name}
           value={formData[name]}
+          aria-label={placeholder}
           onChange={handleChange}
           className={`w-full px-4 py-2 rounded-lg bg-card border border-border focus:border-cyan-500 focus:outline-none transition-colors ${
             icon ? "pl-10" : ""
@@ -505,9 +506,9 @@ const Contact = () => {
             >
               <div className="flex items-center gap-3 mb-4">
                 <FiHelpCircle className="w-5 h-5 text-cyan-400" />
-                <h4 className="font-semibold text-foreground">
+                <h2 className="font-semibold text-foreground">
                   {t("quickResponse.title")}
-                </h4>
+                </h2>
               </div>
               <p className="text-sm text-muted-foreground">
                 {t("quickResponse.message")}
@@ -635,6 +636,7 @@ const Contact = () => {
               <Button
                 type="submit"
                 disabled={isSubmitting}
+                aria-label="submit"
                 className="w-full bg-gradient-to-r from-cyan-500 to-sky-500 hover:from-cyan-600 hover:to-sky-600 text-white font-semibold py-6 transition-all duration-300 hover:scale-105"
               >
                 {isSubmitting ? (
