@@ -49,7 +49,10 @@ const Header = () => {
               ))}
             </ul>
             <a href={`/${locale}#contact`} aria-label="go to contact">
-              <button className="bg-primary text-white px-5 py-2.5 lg:px-6 lg:py-3 rounded-xl hover:opacity-90 transition-all duration-300 hover:scale-105 shadow-[0_0_20px_rgba(99,102,241,0.3)] text-sm lg:text-base font-semibold whitespace-nowrap">
+              <button
+                className="bg-primary text-white px-5 py-2.5 lg:px-6 lg:py-3 rounded-xl hover:opacity-90 transition-all duration-300 hover:scale-105 shadow-[0_0_20px_rgba(99,102,241,0.3)] text-sm lg:text-base font-semibold whitespace-nowrap"
+                aria-label="go to contact"
+              >
                 {t("hireMe")}
               </button>
             </a>
@@ -106,6 +109,7 @@ const Header = () => {
               <button
                 onClick={() => setIsMobileMenuOpen(false)}
                 className="w-full bg-primary text-white px-6 py-3 rounded-xl hover:opacity-90 transition-all duration-300 font-semibold"
+                aria-label="close/open Header"
               >
                 {t("hireMe")}
               </button>

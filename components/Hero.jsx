@@ -75,9 +75,9 @@ const Hero = () => {
           transition={{ delay: 0.4 }}
           className="mt-10 space-y-6"
         >
-          <h2 className="text-xl md:text-2xl text-foreground/80 font-medium max-w-2xl mx-auto">
+          <span className="text-xl md:text-2xl text-foreground/80 font-medium max-w-2xl mx-auto">
             {t("subtitle")}
-          </h2>
+          </span>
 
           <p className="text-base md:text-lg text-muted-foreground max-w-2xl mx-auto leading-relaxed">
             {t("description")}
@@ -86,20 +86,22 @@ const Hero = () => {
 
         {/* Buttons */}
         <div className="mt-12 flex flex-col sm:flex-row items-center justify-center gap-5">
-          <a href="#projects">
+          <a href="#projects" aria-label="head to projects">
             <Button
               size="lg"
               className="group h-14 px-10 rounded-2xl bg-primary text-primary-foreground hover:opacity-90 transition"
+              aria-label="head to projects"
             >
               {t("projects")}
               <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform rtl:rotate-180 rtl:group-hover:-translate-x-1" />
             </Button>
           </a>
-          <a href="#contact">
+          <a href="#contact" aria-label="head to contact">
             <Button
               size="lg"
               variant="outline"
               className="h-14 px-10 rounded-2xl border-border bg-background/40 backdrop-blur-md hover:bg-muted transition"
+              aria-label="head to contact"
             >
               <Computer className="mr-2 w-5 h-5 opacity-60" />
               {t("hire")}

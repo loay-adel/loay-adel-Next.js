@@ -474,9 +474,9 @@ const Contact = () => {
             </div>
 
             <div className="pt-6">
-              <h3 className="text-lg font-semibold text-foreground mb-4">
+              <span className="text-lg font-semibold text-foreground mb-4">
                 {t("social.title")}
-              </h3>
+              </span>
               <div className="flex flex-wrap gap-3">
                 {socialLinks.map((social, index) => (
                   <motion.a
@@ -506,9 +506,9 @@ const Contact = () => {
             >
               <div className="flex items-center gap-3 mb-4">
                 <FiHelpCircle className="w-5 h-5 text-cyan-400" />
-                <h2 className="font-semibold text-foreground">
+                <span className="font-semibold text-foreground">
                   {t("quickResponse.title")}
-                </h2>
+                </span>
               </div>
               <p className="text-sm text-muted-foreground">
                 {t("quickResponse.message")}

@@ -144,7 +144,10 @@ const Projects = () => {
         <div className="flex gap-3 w-full">
           {project.previewLink ? (
             <Link href={project.previewLink} target="_blank" className="flex-1">
-              <Button className="w-full font-medium bg-primary text-primary-foreground hover:bg-primary/90">
+              <Button
+                className="w-full font-medium bg-primary text-primary-foreground hover:bg-primary/90"
+                aria-label="preview link"
+              >
                 <FiExternalLink className="mr-2 w-4 h-4 rtl:ml-2 rtl:mr-0" />
                 {t("liveDemo")}
               </Button>
@@ -153,6 +156,7 @@ const Projects = () => {
             <Button
               disabled
               className="flex-1 cursor-not-allowed bg-muted text-muted-foreground"
+              aria-label="preview link"
             >
               {t("comingSoon")}
             </Button>
@@ -162,6 +166,7 @@ const Projects = () => {
               <Button
                 variant="outline"
                 className="border-border bg-background/40 backdrop-blur-md hover:bg-muted transition"
+                aria-label="Open GitHub repository"
               >
                 <FaGithub className="w-4 h-4" />
               </Button>
@@ -237,6 +242,7 @@ const Projects = () => {
                       <Button
                         variant="outline"
                         className="border-border bg-background/40 backdrop-blur-md hover:bg-muted transition group"
+                        aria-label="collabase/open"
                       >
                         <span className="flex items-center gap-2">
                           {isOpen ? (

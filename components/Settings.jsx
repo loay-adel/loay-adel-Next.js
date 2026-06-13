@@ -81,9 +81,9 @@ const Settings = () => {
           {/* Header */}
           <div className="px-5 py-4 bg-gradient-to-r from-primary/5 to-primary/10 border-b border-border flex items-center justify-between">
             <div>
-              <h3 className="font-semibold text-foreground text-lg">
+              <span className="font-semibold text-foreground text-lg">
                 {t("title")}
-              </h3>
+              </span>
               <p className="text-xs text-muted-foreground mt-0.5">
                 {t("subtitle")}
               </p>
@@ -171,6 +171,7 @@ const Settings = () => {
             <button
               onClick={() => setSettingOpen(false)}
               className="w-full py-2 text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
+              aria-label={t("close")}
             >
               {t("close")}
             </button>

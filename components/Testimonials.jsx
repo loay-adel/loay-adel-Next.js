@@ -213,9 +213,9 @@ const Testimonials = () => {
                 <CardContent>
                   <div className="flex items-center justify-between pt-3 border-t border-border">
                     <div>
-                      <h4 className="font-semibold text-sm text-foreground group-hover:text-cyan-400 transition-colors">
+                      <span className="font-semibold text-sm text-foreground group-hover:text-cyan-400 transition-colors">
                         {t(`titles.${testimonial.titleKey}`)}
-                      </h4>
+                      </span>
                       <div className="flex items-center gap-2 mt-1">
                         <p className="text-xs text-muted-foreground">
                           {t("client")}
@@ -234,6 +234,7 @@ const Testimonials = () => {
                         variant="ghost"
                         size="sm"
                         className="text-muted-foreground hover:text-cyan-400 hover:bg-cyan-500/10"
+                        aria-label="preview link"
                       >
                         <ExternalLink className="w-4 h-4" />
                       </Button>
@@ -256,6 +257,7 @@ const Testimonials = () => {
             <Button
               onClick={() => setVisibleCount(hasMore ? testimonials.length : 6)}
               variant="outline"
+              aria-label={t("viewMore") || "Show More Reviews"}
               className="px-8 py-6 text-lg font-semibold border-cyan-500/30 hover:bg-gradient-to-r hover:from-cyan-500 hover:to-sky-500 hover:text-white hover:border-transparent transition-all duration-300 group"
             >
               {hasMore ? (
@@ -290,9 +292,9 @@ const Testimonials = () => {
                   <stat.icon className="w-6 h-6 text-cyan-400" />
                 </div>
               </div>
-              <h3 className="text-3xl font-bold mb-2 text-foreground">
+              <span className="text-3xl font-bold mb-2 text-foreground">
                 {stat.value}
-              </h3>
+              </span>
               <p className="text-sm text-muted-foreground">{stat.label}</p>
             </Card>
           ))}
