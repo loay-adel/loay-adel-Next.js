@@ -121,12 +121,10 @@ export async function generateMetadata({ params }) {
         },
       ],
     },
-    manifest: "/site.webmanifest",
     verification: {
       google: process.env.GOOGLE_SITE_VERIFICATION,
     },
     alternates: {
-      canonical: `${process.env.NEXT_PUBLIC_SITE_URL}/${locale}`,
       languages: {
         en: `${process.env.NEXT_PUBLIC_SITE_URL}/en`,
         ar: `${process.env.NEXT_PUBLIC_SITE_URL}/ar`,

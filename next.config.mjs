@@ -9,7 +9,6 @@ const nextConfig = {
     optimizeCss: true,
     optimizePackageImports: ["lucide-react", "react-icons"],
   },
-  swcMinify: true,
   compress: true,
 };
 

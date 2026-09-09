@@ -3,7 +3,6 @@
 import React, { useEffect, useState } from "react";
 import { motion, animate } from "framer-motion";
 import { useTranslations, useLocale } from "next-intl";
-import { useTheme } from "next-themes";
 import {
   FaHtml5,
   FaCss3,
